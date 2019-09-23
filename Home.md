@@ -6,4 +6,4 @@
 # Topics
 
 * [[Networking]]
-** [[Security]]
+* [[Security]]
