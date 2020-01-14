@@ -2,6 +2,8 @@
 ## Course Journal
 * [[NET-250-01]]
 * [[NET-340-01]]
+* [[SYS-265-02]]
+* [[SEC-350-01]]
 
 ***
 # Topics
