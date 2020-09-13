@@ -1,11 +1,15 @@
 # Giang Pham - Tech Journal
 ## Course Journal
+### 2020 Spring
 * [[NET-250-01]]
 * [[NET-340-01]]
 * [[SYS-265-02]]
 * [[SEC-350-01]]
-* [[SEC-335-01]]
+
+### 2020 Fall
 * [[NET-330-01]]
+* [[SEC-335-01]]
+
 ***
 # Topics
 
