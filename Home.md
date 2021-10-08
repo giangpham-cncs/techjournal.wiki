@@ -12,7 +12,7 @@
 * [FOR-440 : Netforensic and Threat Hunting](https://github.com/giangpham-cncs/techjournal/wiki/FOR-440-01)
 
 ### 2021 Spring
-* [SYS-350 : Enterprise Virtualization](https://github.com/giangpham-cncs/techjournal/wiki/SYS-350-01)
+* [SYS-350 : Enterprise Virtualization](https://github.com/giangpham-cncs/techjournal/wiki/SYS-350)
 
 ***
 # Topics
