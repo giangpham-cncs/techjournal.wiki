@@ -7,8 +7,8 @@
 * [[SEC-350]]
 
 ### 2020 Fall
-* [[NET-330 : Network Design]]
-* [[SEC-335 : Ethical Hacking and Penetration Testing]]
+* [[NET-330]]
+* [[SEC-335-Ethical Hacking and Penetration Testing]]
 * [[FOR-440 : Netforensic and Threat Hunting]]
 
 ### 2021 Spring
