@@ -9,7 +9,7 @@
 ### 2020 Fall
 * [NET-330]
 * [SEC-335]
-* [FOR-440]
+* [FOR-440](https://github.com/giangpham-cncs/techjournal/wiki/FOR-440-01)
 
 ### 2021 Spring
 * [[SYS-350]]
