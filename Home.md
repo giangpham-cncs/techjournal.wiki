@@ -7,9 +7,9 @@
 * [[SEC-350-01]]
 
 ### 2020 Fall
-* [[NET-330-01 : Network Design]]
-* [[SEC-335-01 : Ethical Hacking and Penetration Testing]]
-* [[FOR-440-01 : Netforensic and Threat Hunting]]
+* [[NET-330 : Network Design]]
+* [[SEC-335 : Ethical Hacking and Penetration Testing]]
+* [[FOR-440 : Netforensic and Threat Hunting]]
 
 ### 2021 Spring
 * [[SYS-350 : Enterprise Virtualization]]
