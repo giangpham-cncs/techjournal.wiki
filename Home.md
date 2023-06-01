@@ -2,8 +2,8 @@
 
 ### 2020 Spring
 * [NET-250](https://github.com/giangpham-cncs/techjournal/wiki/NET-250-01)
-* [[NET-340]]
-* [[SYS-265]]
+* [NET-340](https://github.com/giangpham-cncs/techjournal/wiki/NET-340-01)
+* [SYS-265](https://github.com/giangpham-cncs/techjournal/wiki/SYS-265-02)
 * [[SEC-350]]
 
 ### 2020 Fall
