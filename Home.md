@@ -1,7 +1,7 @@
 # Giang Pham - Tech Journal
 
 ### 2020 Spring
-* [[NET-250]]
+* [NET-250](https://github.com/giangpham-cncs/techjournal/wiki/NET-250-01)
 * [[NET-340]]
 * [[SYS-265]]
 * [[SEC-350]]
