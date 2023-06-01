@@ -1,4 +1,4 @@
-# Giang Pham - Tech Journal
+# Tech Journal
 
 ### 2020 Spring
 * [NET-250](https://github.com/giangpham-cncs/techjournal/wiki/NET-250-01)
