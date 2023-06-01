@@ -1,9 +1,9 @@
 # Tech Journal
 
 ### 2020 Spring
-* [NET-250](https://github.com/giangpham-cncs/techjournal/wiki/NET-250-01)
-* [NET-340 : Mobile, Wireless, Unified Communication Telecoms](https://github.com/giangpham-cncs/techjournal/wiki/NET-340-01)
-* [SYS-265 : Sysadmin and Net Services II](https://github.com/giangpham-cncs/techjournal/wiki/SYS-265-02)
+* [[NET-250]]
+* [[NET-340 : Mobile, Wireless, Unified Communication Telecoms]]
+* [[SYS-265 : Sysadmin and Net Services II]]
 * [[SEC-350 : Network and Security Control]]
 
 ### 2020 Fall
