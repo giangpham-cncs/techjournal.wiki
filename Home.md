@@ -1,5 +1,5 @@
 # Giang Pham - Tech Journal
-## Course Journal
+
 ### 2020 Spring
 * [[NET-250]]
 * [[NET-340]]
@@ -13,9 +13,3 @@
 
 ### 2021 Spring
 * [SYS-350 : Enterprise Virtualization](https://github.com/giangpham-cncs/techjournal/wiki/SYS-350)
-
-***
-# Topics
-
-* [[Networking]]
-* [[Security]]
