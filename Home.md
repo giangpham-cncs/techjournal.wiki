@@ -1,4 +1,4 @@
-# Tech Journal
+# Tech Journal - Champlain College 2017-2021
 
 ### 2020 Spring
 * [[NET-250]]
